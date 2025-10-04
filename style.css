@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    width: 100%;
+    max-width: 1440px;
+
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    padding: 20px 0;
+    border-bottom: 1px solid lightgrey;   
+}
+
+nav a{
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 600;
+}
+
+nav h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-left: 80px;
+}
+
+.navLinks{
+    display: flex;
+    gap: 40px;
+}
+
+.navLinks a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: gray;
+    font-size: 18px;
+    font-weight: 900;
+    transition: all 0.2s ease-in;
+} 
+
+.navLinks a:hover{
+    color: #4338CA;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
+
+.btn{
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: none;
+    margin-right: 80px;
+    font-weight: 700;
+}
+
+.loginBtn{ 
+    background-color: #EEF2FF;
+    color: #4338CA;
+    margin-right: 8px;
+    transition: all 0.2s ease-in;
+}
+
+.loginBtn:hover{ 
+    background-color: #afc2fd;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
+
+
+.actionBtn{
+    background-color: #4338CA;
+    color: #EEF2FF;
+    transition: all 0.2s ease-in;
+}
+
+.actionBtn:hover{
+    background-color: #afc2fd;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
+
+.firstSection .flexDiv{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    margin-left: 200px;
+    margin-top: 100px;
+    size: 200px;
+}
+
+.firstSection .leftDiv{
+    zoom: 110%;
+}
+
+.firstSection .leftDiv h1{
+    line-height: 50px;
+    font-family: "Roboto", sans-serif;
+}
+
+.firstSection .leftDiv h1 span{
+    color: #4F46E5;
+    font-family: "Roboto", sans-serif;
+}
+
+.firstSection .leftDiv p{
+    color: gray;
+    font-size: 18px;
+    margin: 20px 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.firstSection .leftDiv button{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    background: #FB0074;
+    background: linear-gradient(90deg, rgba(251, 0, 116, 1) 0%, rgba(169, 0, 242, 1) 50%);
+    border-radius: 8px;
+    color: white;
+    transition: all 0.2s ease-in;
+
+}
+
+.firstSection .leftDiv button:hover{
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
+
+
+
+.firstSection .rightDiv{
+    border: 1px solid #A7A2F2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 40px 80px 40px;
+    width: fit-content;
+    border-radius: 8px;
+    zoom: 120%;
+}
+
+.firstSection .rightDiv .infoDiv{
+    margin: 50px 0px 20px 0px;
+}
+
+.firstSection .rightDiv .infoDiv span{
+    font-size: 13px;
+    margin-left: 13px;
+    color: gray;
+    margin-top: 13px;
+}
+
+.firstSection .rightDiv .infoDiv p{
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+
+.firstSection .rightDiv .btnContainer{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.firstSection .rightDiv .secondBtn{
+    background-color: #B1B2F8;
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    border: none;
+}
+
+.firstSection .rightDiv .mainBtn{
+    height: 90px;
+    width: 90px;
+    background: #FB0074;
+    background: linear-gradient(90deg, rgba(251, 0, 116, 1) 0%, rgba(169, 0, 242, 1) 50%);
+    border-radius: 100%;
+    border: none;
+}
+
+.firstSection .rightDiv .mainBtn:hover{
+    cursor: pointer;
+}
+
+
+.firstSection .rightDiv .continueBtn{
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+    border: none;
+    background-color: #A7A2F2;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 50px;
+    height: 40px;
+    width: 130px;
+    padding-left: 10px;
+    transition: all 0.2s ease-in;
+}
+
+.firstSection .rightDiv .continueBtn:hover{
+    scale: 1.1;
+    transition: all 0.2s ease-in;
+    cursor: pointer;
+}
+
+.secondSection{
+    margin-top: 200px;
+}
+
+.secondSection h4{
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    zoom: 160%;
+}
+
+.secondSection h1{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    zoom: 130%;
+}
+
+.secondSection .infoCards{
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    place-items: center;
+    justify-content: space-between;
+    zoom: 80%;
+}
+
+.secondSection .infoCards .topCards{
+    margin-top: 100px;
+    background-color: aliceblue;
+    border-radius: 8%;
+    padding: 40px;
+}
+
+.secondSection .infoCards .bottomCards{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    background-color: aliceblue;
+    border-radius: 8%;
+    padding: 40px;
+}
+
+ .secondSection button{
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px;
+    margin: auto;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    background: #FB0074;
+    background: linear-gradient(90deg, rgba(251, 0, 116, 1) 0%, rgba(169, 0, 242, 1) 50%);
+    border-radius: 8px;
+    color: white;
+    transition: all 0.2s ease-in;
+    margin-bottom: 40px;
+}
+
+.secondSection button:hover{
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
